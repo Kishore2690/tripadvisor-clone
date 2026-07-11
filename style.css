@@ -1,13 +1,13 @@
 * {
-    margin: 0;
-    padding: 0;
+    margin: 0px ;
+    padding:0px ;
 }
 
 body {
     font-family: "Poppins", sans-serif;
 }
 
-.navbar__s1 img {
+.navbar__s1__title img {
     width: 45px;
 }
 
@@ -22,13 +22,33 @@ body {
     top: 0px;
     z-index: 1;
 }
+.navbar__s1{
+    display: flex;
+    gap: 60px;
+}
+.navbar__s1 button{
+    font-family:"Poppins", sans-serif;
+    border-radius: 30px;
+    font-size: 16px;
+    width: 120px;
+    background-color: white;
+    font-weight: 600;
+    border: none;
 
-.navbar__s1 {
+}
+.navbar__s1 button:hover{
+    box-shadow: rgba(28, 219, 3, 0.35) 0px 5px 15px;
+    transition: 1s;
+}
+
+
+.navbar__s1__title {
     display: flex;
 }
 
 .navbar__s2 {
     display: flex;
+    justify-content: space-between;
     gap: 10px;
 }
 
@@ -100,7 +120,6 @@ body {
     margin-bottom: 10px;
 
 
-
 }
 
 .search__s2 p {
@@ -122,6 +141,8 @@ body {
 .search__s3 {
     width: 60%;
     padding: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -164,19 +185,17 @@ body {
 
 .context__gallery {
     display: flex;
-    justify-content: space-between;
+    justify-content:space-evenly;
     gap: 10px;
     background-color: #00D352;
-    width: 85%;
     height: 450px;
-    margin-left: 75px;
-    margin-right: 75px;
+    margin: 50px 100px;
     border-radius: 20px;
-    margin: 50px auto;
+    
 }
 
 .context__gallery img {
-    width: 45%;
+    width: 40%;
     height: 90%;
     margin: 20px;
     border-radius: 20px;
@@ -186,6 +205,8 @@ body {
 .context__desc {
     width: 50%;
     height: 90%;
+    text-align: center;
+    margin-top: 60px;
 }
 
 .context__desc h1 {
@@ -222,7 +243,7 @@ body {
 }
 
 .interest {
-    margin: 50px 75px;
+    margin: 50px 90px;
     padding: 10px;
 
 }
@@ -230,17 +251,16 @@ body {
 .interest__gallery {
     display: flex;
     justify-content: space-between;
+    gap:10px;
     flex-wrap: wrap;
-    margin-top: 10px;
+    margin-top: 20px;
 
 }
 
 .image-card {
     position: relative;
-    flex-basis: 20%;
+    flex-basis: 24%;
     flex-grow: 1;
-    margin: 5px;
-
 }
 
 .image-card h2 {
@@ -253,7 +273,7 @@ body {
 .image-card img {
     width: 270px;
     height: 290px;
-    border-radius: 20px;
+    border-radius: 10px;
 
 }
 
@@ -263,7 +283,7 @@ body {
 }
 
 .experience {
-    margin: 50px 75px;
+    margin: 50px 90px;
     padding: 10px;
 
 }
@@ -272,21 +292,22 @@ body {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    margin-top: 10px;
+    gap: 10px;
+    margin-top: 20px;
 }
 
 .foundation__s2 img {
     width: 25px;
 }
 
+
 .foundation {
     display: flex;
     justify-content: space-between;
-    gap: 20px;
-    padding: 25px;
+    gap: 10px;
+    padding: 20px;
     background-color: #F7F7F7;
-    margin-left: 75px;
-    margin-right: 75px;
+    margin:50px 90px ;
 }
 
 .foundation__s2__header {
@@ -295,27 +316,28 @@ body {
 }
 
 .foundation__s2 {
-    padding: 50px;
+    padding: 30px;
     display: flex;
     flex-direction: column;
     align-items: center;
-
 }
 
 .foundation__s2__context {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 10px;
+    padding: 20px;
 }
 
 .foundation__s2__context h3 {
-    font-size: 30px;
-    text-align: center
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
 }
 
 .foundation__s2__context p {
     text-align: center;
+    font-size: 18px;
 }
 
 .foundation__s2__context button {
@@ -337,7 +359,8 @@ body {
 }
 
 .wanderlab__s1 img {
-    height: 520px;
+    height: 510px;
+
 }
 
 .wanderlab__s2 img {
@@ -350,8 +373,8 @@ body {
     gap: 20px;
     padding: 25px;
     background-color: #F7F7F7;
-    margin-left: 75px;
-    margin-right: 75px;
+    margin: 40px 90px;
+    
 }
 
 .wanderlab__s2__header {
@@ -414,9 +437,10 @@ body {
 .awards {
     background-color: #002B11;
     display: flex;
-    justify-content: space-around;
     color: white;
     margin-top: 50px;
+    margin-left: 80px;
+    margin-right: 80px;
 
 }
 
@@ -427,8 +451,8 @@ body {
 }
 
 .awards__s2 img {
-    height: 600px;
-    width: 300px;
+    height: 500px;
+    width: 280px;
     border-radius: 150px;
     z-index: 1;
 }
@@ -444,17 +468,12 @@ body {
     font-size: 50px;
 }
 
-.awards__s1 p {
-    margin-top: 20px;
-    padding: 20px;
-}
-
 .circle1 {
     height: 200px;
     width: 200px;
     background-color: #FFEF0E;
     border-radius: 50%;
-    margin-top: 200px;
+    top: 200px;
     position: relative;
     left: 40px;
 
@@ -465,17 +484,14 @@ body {
     width: 200px;
     background-color: #00EB5B;
     border-radius: 50%;
-    margin-top: 200px;
+    top: 200px;
     position: relative;
     right: 40px;
-
 }
 
 .awards__s2 {
     display: flex;
     transform: rotate(30deg);
-    padding-left: 20px;
-    padding-right: 20px;
 }
 
 .awards__s1 button {
@@ -495,6 +511,8 @@ body {
 
 .footer {
     margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
     background-color: #F7F7F7;
 }
 
